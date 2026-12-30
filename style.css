@@ -441,3 +441,76 @@ body {
   .pairs-grid { grid-template-columns: repeat(2, 1fr); }
   .awards-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+.sound-btn {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(16, 245, 135, 0.35);
+  background: rgba(16, 245, 135, 0.08);
+  color: var(--emerald);
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.sound-btn.on {
+  background: var(--emerald);
+  color: #03130b;
+  box-shadow: 0 0 16px rgba(16, 245, 135, 0.45);
+}
+
+/* V4 Group Lore Documentary Replays & Live Scoreboard */
+.chapter-lore {
+  background: radial-gradient(circle at 50% 15%, rgba(251, 191, 36, 0.12), transparent 55%), #050a07;
+}
+.lore-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+.lore-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  border-radius: 20px;
+  padding: 20px;
+}
+.lore-head {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 6px; margin-bottom: 8px;
+}
+.lore-tag {
+  font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em;
+  color: var(--gold); background: rgba(251, 191, 36, 0.12);
+  padding: 3px 9px; border-radius: 999px;
+}
+.lore-date { font-size: 0.74rem; color: var(--emerald); font-weight: 700; }
+.lore-title { font-size: 1.2rem; font-weight: 900; margin-bottom: 6px; }
+.lore-summary { font-size: 0.86rem; color: var(--muted); margin-bottom: 14px; }
+.chat-replay {
+  display: grid; gap: 8px;
+  background: rgba(0, 0, 0, 0.34);
+  border-radius: 14px; padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.chat-bubble {
+  background: rgba(16, 245, 135, 0.08);
+  border-left: 3px solid var(--emerald);
+  border-radius: 10px; padding: 8px 12px;
+}
+.chat-bubble.sys {
+  background: rgba(251, 191, 36, 0.08);
+  border-left-color: var(--gold);
+  font-style: italic;
+}
+.cb-meta {
+  display: flex; justify-content: space-between; font-size: 0.7rem;
+  color: var(--emerald); margin-bottom: 3px;
+}
+.chat-bubble.sys .cb-meta { color: var(--gold); }
+.cb-text { font-size: 0.88rem; color: var(--text); }
+.scoreboard-list { display: grid; gap: 8px; }
+.sb-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 9px 12px; border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04); font-size: 0.9rem; font-weight: 700;
+}
+.sb-row strong { color: var(--gold); }
+@media (min-width: 768px) {
+  .lore-grid { grid-template-columns: repeat(2, 1fr); }
+}

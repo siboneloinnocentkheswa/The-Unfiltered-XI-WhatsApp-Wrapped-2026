@@ -1,18 +1,107 @@
 [
   {
+    "id": "rage-bait-champion",
+    "title": "The Official Rage Bait Champion",
+    "icon": "🔥",
+    "winner": "Sibonelo_Kheswa",
+    "nominees": [
+      "Rosey",
+      "Lesele",
+      "Zakazaka"
+    ],
+    "stat": "30 explicit tags · 67 bait hits",
+    "confidence": "High",
+    "reason": "Re-investigated beyond keyword rates! Multiple members independently confirm Sibonelo as the primary baiter — Keagan admitted he got rage-baited by him, Zakazaka called his fake retirement a 'sad day', and he posted 30 explicit 'ragebait' tags (over 2× #2). Rosey earns fierce runner-up status as the 'Master Baiter'.",
+    "evidence": "Oct 26 retirement saga · Dec 18 Lol Complain walkout participation · Aug 29 'Master Baiter' banter with Rosey · 67 provocative-term hits."
+  },
+  {
+    "id": "most-baited",
+    "title": "Most Successfully Rage-Baited",
+    "icon": "🎣",
+    "winner": "Lol Complain",
+    "nominees": [
+      "~ Keagan",
+      "Lesele",
+      "Zakazaka"
+    ],
+    "stat": "Left the group he founded",
+    "confidence": "High",
+    "reason": "Nobody in 2026 topped the Dec 18 walkout. After an 11-minute rename and two minutes of '#weRespectHim' teasing, Lol Complain left Akatsuki FC — the very group he created — prompting Zakazaka's instant verdict: 'Y'all rage baited him😭'.",
+    "evidence": "2026/12/18 15:43 system event ('Lol Complain left.') · Rosey ('He left kak tht he started🤣') · Zakazaka ('Y'all rage baited him😭')."
+  },
+  {
+    "id": "founding-father",
+    "title": "The Founding Father Award",
+    "icon": "🏛️",
+    "winner": "Lol Complain",
+    "nominees": [
+      "Sibonelo_Kheswa",
+      "Lesele",
+      "Rosey"
+    ],
+    "stat": "Founded 2026/01/25",
+    "confidence": "High",
+    "reason": "Without Lol Complain pressing 'Create Group' on January 25, 2026, none of these 56,723 messages, friendships, or legends would exist. Founder status is permanent — even without admin rights.",
+    "evidence": "System event 2026/01/25 20:32: 'Lol Complain created group \"Akatsuki FC\".'"
+  },
+  {
+    "id": "rebrand-menace",
+    "title": "The Rebrand Menace",
+    "icon": "🔄",
+    "winner": "Sibonelo_Kheswa",
+    "nominees": [
+      "Lesele",
+      "Lol Complain"
+    ],
+    "stat": "3 of 5 group renames",
+    "confidence": "High",
+    "reason": "Responsible for 'Fakenaldo's Group.' (lasted 2 minutes), 'Don't tag Lol Complain Fc' (lasted 11 minutes), and the iconic final rebrand to 'The Unfiltered XI' on Dec 28.",
+    "evidence": "System events: 2026/10/12 18:43 · 2026/12/18 15:26 · 2026/12/28 22:26."
+  },
+  {
+    "id": "dynamic-duo",
+    "title": "The Dynamic Duo Award",
+    "icon": "⚡",
+    "winner": "Sibonelo_Kheswa & Lesele",
+    "nominees": [
+      "Sibonelo & Zakazaka",
+      "Sibonelo & New Here",
+      "Lesele & New Here"
+    ],
+    "stat": "4,261 rapid exchanges",
+    "confidence": "High",
+    "reason": "The undisputed engine of the chat — 4,261 back-and-forth messages within 2 minutes of each other across six months, plus birthday alarms at 00:08 and 05:46.",
+    "evidence": "4,261 consecutive replies within 2 min (1,408 more than #2 duo Sibonelo & Zakazaka)."
+  },
+  {
+    "id": "comeback-king",
+    "title": "The Comeback King (3× Exit)",
+    "icon": "🚪",
+    "winner": "~ Alain",
+    "nominees": [
+      "Lol Complain",
+      "Meta AI",
+      "Mogau"
+    ],
+    "stat": "Left 3 separate times",
+    "confidence": "High",
+    "reason": "Honourable nod to Lol Complain's Dec 18 return — but system events prove '~ Alain' left this chat THREE separate times in August alone (Aug 16, Aug 25, Aug 30). Hall of Fame revolving-door energy.",
+    "evidence": "System events: 2026/08/16 21:58 · 2026/08/25 19:19 · 2026/08/30 14:01."
+  },
+  {
     "id": "main-character",
-    "title": "The Main Character Award",
+    "title": "Main Character & Ironman",
     "icon": "👑",
     "winner": "Sibonelo_Kheswa",
     "nominees": [
       "Lesele",
       "Zakazaka",
-      "New Here"
+      "Rosey"
     ],
-    "stat": "14,499 msgs (25.6%)",
+    "stat": "14,499 msgs · 193/194 days",
     "confidence": "High",
-    "reason": "Accounted for over a quarter of every message in the group across all 194 active days — and anchored 4 of the top 5 conversation pairs.",
-    "evidence": "14,499 total messages · 194/194 active days · 4,261 quick exchanges with Lesele."
+    "reason": "Missed literally ONE calendar day across six months (corrected from 194/194!). Accounted for 25.6% of all group messages and kept the energy alive every single week.",
+    "evidence": "14,499 total messages · 193/194 active days."
   },
   {
     "id": "media-merchant",
@@ -26,23 +115,8 @@
     ],
     "stat": "4,331 media (42.3%)",
     "confidence": "High",
-    "reason": "Out-posted every single person in raw media placeholders — nearly half of his entire presence was images, videos, GIFs, or stickers.",
-    "evidence": "4,331 media placeholders out of 10,228 messages (42.3% media rate)."
-  },
-  {
-    "id": "rage-bait-champion",
-    "title": "Rage Bait Champion",
-    "icon": "🔥",
-    "winner": "~ Keagan",
-    "nominees": [
-      "Rosey",
-      "Sibonelo_Kheswa",
-      "David"
-    ],
-    "stat": "2.15% spicy-term rate",
-    "confidence": "Medium-High",
-    "reason": "Not based on raw volume! Among all 1,000+ message regulars, Keagan posted the highest rate of provocative/rage-bait terminology per text message — pure surgical provocation.",
-    "evidence": "21 rage-term hits in 978 text messages (2.15% rate) + '3v1 and YAMAL decided he wants to be the middle man and got his ass nutmegged' (2026/10/26)."
+    "reason": "Nearly half of everything Lesele sent wasn't even text — pure stickers, screenshots, videos, and memes deployed with surgical comedic timing.",
+    "evidence": "4,331 exact '<Media omitted>' placeholders out of 10,228 messages."
   },
   {
     "id": "one-man-podcast",
@@ -56,8 +130,8 @@
     ],
     "stat": "6.78 words/message",
     "confidence": "High",
-    "reason": "When Rosey types, he doesn't send 'fr' — he delivers full essays, match analyses, and surgical football roasts.",
-    "evidence": "6.78 avg words/text across 3,395 text messages · 'More delusional than arsenal fans🥀' (2026/12/02)."
+    "reason": "Consistent winner across word-count checks. When Rosey types, he delivers full match essays and iconic roasts like 'More delusional than arsenal fans🥀'.",
+    "evidence": "6.78 avg words/text across 3,395 pure-text messages."
   },
   {
     "id": "emoji-addict",
@@ -71,23 +145,39 @@
     ],
     "stat": "1.48 emojis/text",
     "confidence": "High",
-    "reason": "Averaged nearly 1.5 emojis for every single written message — ahead of every other active member in the archive.",
-    "evidence": "3,082 emojis across 2,085 text messages (1.48 emojis/msg) · Also founded Akatsuki FC on Jan 25, 2026."
+    "reason": "Recalculated consistently across pure-text messages (min 100 texts): Lol Complain (1.48/msg) beats Zakazaka (1.36/msg) and New Here (1.34/msg).",
+    "evidence": "3,082 emojis across 2,085 pure-text messages."
   },
   {
     "id": "late-night-ceo",
-    "title": "Late-Night CEO",
+    "title": "Late-Night CEO (22:00–04:59)",
     "icon": "🌙",
-    "winner": "~ Keagan",
+    "winner": "Sibonelo_Kheswa",
     "nominees": [
       "New Here",
-      "Sibonelo_Kheswa",
-      "Lol Complain"
+      "Lesele",
+      "~ €Lero¥",
+      "~ Keagan"
     ],
-    "stat": "15.4% after 10 PM",
+    "stat": "1,644 night msgs · 8.5/night",
     "confidence": "High",
-    "reason": "By share of activity between 22:00 and 04:59, Keagan takes the night shift crown, just edging out New Here (14.7%).",
-    "evidence": "216 of 1,406 messages sent between 22:00 and 04:59 (15.4%)."
+    "reason": "Fairly adjusted for join dates! Sibonelo led the entire 194-day graveyard shift ahead of New Here (944, 4.9/night) and Lesele (911, 4.7/night).",
+    "evidence": "1,644 messages sent 22:00–04:59 across 194 days."
+  },
+  {
+    "id": "night-shift-rookie",
+    "title": "After-Hours Rookie",
+    "icon": "🦉",
+    "winner": "~ Keagan",
+    "nominees": [
+      "~ €Lero¥",
+      "New Here",
+      "~ 🐆ツ"
+    ],
+    "stat": "15.4% night share in 65d",
+    "confidence": "High",
+    "reason": "Joined October 26 and immediately logged the highest percentage of late-night activity of any 1,000+ message member (15.4%).",
+    "evidence": "First seen 2026/10/26 · 216 of 1,406 messages after 10 PM."
   },
   {
     "id": "edit-perfectionist",
@@ -101,8 +191,8 @@
     ],
     "stat": "134 edited messages",
     "confidence": "High",
-    "reason": "No typos survive Zakazaka's revision department. Led the entire group in edited messages by a massive 54-message margin.",
-    "evidence": "134 '<This message was edited>' indicators vs #2 New Here (80)."
+    "reason": "Beat #2 New Here (80) by 54 edited messages — proof that typos don't stand a chance on Zakazaka's watch.",
+    "evidence": "134 '<This message was edited>' indicators."
   },
   {
     "id": "delete-assassin",
@@ -116,8 +206,8 @@
     ],
     "stat": "88 deleted (6.3%)",
     "confidence": "High",
-    "reason": "Dropped 88 deleted messages — more than anyone else in the entire archive, including members with 10x more total messages.",
-    "evidence": "88 deleted messages out of 1,387 total (6.3% delete rate)."
+    "reason": "Dropped 88 deleted messages — more than members with 10× his volume. Hit send, second-guessed, erased history.",
+    "evidence": "88 deleted indicators out of 1,387 messages."
   },
   {
     "id": "night-grind-mvp",
@@ -131,12 +221,57 @@
     ],
     "stat": "6,418 msgs · 944 late-night",
     "confidence": "High",
-    "reason": "Second-highest late-night message count in the whole group (944), second-highest essay length (6.38 words/msg), and unstoppable energy even on 'burger king net'.",
-    "evidence": "6,418 messages · 203 messages on Nov 5 (busiest day) · 'Yeah, and i have burger king net 🤣' (2026/08/27)."
+    "reason": "Second-highest late-night count (944), 203 messages on Nov 5 (busiest day), and delivered the immortal 'Our time to rule 🙌' on Dec 28.",
+    "evidence": "2026/12/28 22:33 · 2026/08/27 'burger king net 🤣'."
+  },
+  {
+    "id": "late-season-rookie",
+    "title": "Late-Season Speedrun",
+    "icon": "🚀",
+    "winner": "~ €Lero¥",
+    "nominees": [
+      "~ Keagan",
+      "New Here",
+      "Zakazaka"
+    ],
+    "stat": "3,945 msgs in 4 months",
+    "confidence": "High",
+    "reason": "Zero messages in June, July, or August — entered September 27 and stormed straight to #5 overall.",
+    "evidence": "Jun 0 · Jul 0 · Aug 0 · Sep 189 · Oct 989 · Nov 1,565 · Dec 1,202."
+  },
+  {
+    "id": "unexpected-main-char",
+    "title": "Unexpected Main Character",
+    "icon": "🎯",
+    "winner": "David",
+    "nominees": [
+      "Dylan? (Unresolved)",
+      "~ Sthupha",
+      "MESSI"
+    ],
+    "stat": "267 msgs · Day 2 classic",
+    "confidence": "Medium-High",
+    "reason": "Just 267 messages all year — yet fired the archive's opening shot on Day 2 ('Typical pessi fan💀') that set the tone for six months.",
+    "evidence": "2026/06/22 verbatim message."
+  },
+  {
+    "id": "wifi-survivor",
+    "title": "The Lag & Wi-Fi Survivor",
+    "icon": "📶",
+    "winner": "Zakazaka",
+    "nominees": [
+      "Sibonelo_Kheswa",
+      "New Here",
+      "~ €Lero¥"
+    ],
+    "stat": "24 network/lag mentions",
+    "confidence": "High",
+    "reason": "Battled constant lag and signal drama while still climbing to #3 overall with 7,306 messages.",
+    "evidence": "24 verified lag/network/data mentions."
   },
   {
     "id": "ghost-cameo",
-    "title": "The Legendary Ghost Cameo",
+    "title": "Legendary Ghost Cameo",
     "icon": "👻",
     "winner": "~ Onako",
     "nominees": [
@@ -146,37 +281,7 @@
     ],
     "stat": "1 message total",
     "confidence": "High",
-    "reason": "Walked into a 56,723-message thunderstorm, dropped exactly one verified message, and vanished like a mythical figure.",
-    "evidence": "1 total message recorded across the 194-day archive."
-  },
-  {
-    "id": "late-season-rookie",
-    "title": "Late-Season Speedrun Award",
-    "icon": "🚀",
-    "winner": "~ €Lero¥",
-    "nominees": [
-      "New Here",
-      "~ Keagan",
-      "Zakazaka"
-    ],
-    "stat": "3,945 msgs in 4 months",
-    "confidence": "High",
-    "reason": "Zero messages in June, July, or August — then debuted in September and somehow finished #5 overall in the entire group.",
-    "evidence": "Monthly split: Jun 0 · Jul 0 · Aug 0 · Sep 189 · Oct 989 · Nov 1,565 · Dec 1,202."
-  },
-  {
-    "id": "birthday-mvp",
-    "title": "First-On-The-Scene Award",
-    "icon": "🎂",
-    "winner": "Sibonelo_Kheswa",
-    "nominees": [
-      "Lesele",
-      "Rosey",
-      "~ Dylan 67"
-    ],
-    "stat": "00:08 AM birthday alarm",
-    "confidence": "Medium-High",
-    "reason": "Beat everyone by waking up the whole group at 00:08 AM with '@all' for Lesele's birthday — rivaled by Lesele hitting Sibonelo's birthday at 05:46 AM sharp.",
-    "evidence": "2026/09/23 00:08 ('@Lesele Happy Birthday Son') & 2026/09/23 00:09 ('@all')."
+    "reason": "Dropped a single verified message across 194 days of chaos and disappeared into folklore.",
+    "evidence": "1 total message in the full archive."
   }
 ]

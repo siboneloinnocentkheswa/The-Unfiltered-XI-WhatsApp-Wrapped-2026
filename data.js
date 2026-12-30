@@ -848,19 +848,108 @@ window.WRAPPED_DATA = {
   ],
   "awards": [
     {
+      "id": "rage-bait-champion",
+      "title": "The Official Rage Bait Champion",
+      "icon": "🔥",
+      "winner": "Sibonelo_Kheswa",
+      "nominees": [
+        "Rosey",
+        "Lesele",
+        "Zakazaka"
+      ],
+      "stat": "30 explicit tags · 67 bait hits",
+      "confidence": "High",
+      "reason": "Re-investigated beyond keyword rates! Multiple members independently confirm Sibonelo as the primary baiter — Keagan admitted he got rage-baited by him, Zakazaka called his fake retirement a 'sad day', and he posted 30 explicit 'ragebait' tags (over 2× #2). Rosey earns fierce runner-up status as the 'Master Baiter'.",
+      "evidence": "Oct 26 retirement saga · Dec 18 Lol Complain walkout participation · Aug 29 'Master Baiter' banter with Rosey · 67 provocative-term hits."
+    },
+    {
+      "id": "most-baited",
+      "title": "Most Successfully Rage-Baited",
+      "icon": "🎣",
+      "winner": "Lol Complain",
+      "nominees": [
+        "~ Keagan",
+        "Lesele",
+        "Zakazaka"
+      ],
+      "stat": "Left the group he founded",
+      "confidence": "High",
+      "reason": "Nobody in 2026 topped the Dec 18 walkout. After an 11-minute rename and two minutes of '#weRespectHim' teasing, Lol Complain left Akatsuki FC — the very group he created — prompting Zakazaka's instant verdict: 'Y'all rage baited him😭'.",
+      "evidence": "2026/12/18 15:43 system event ('Lol Complain left.') · Rosey ('He left kak tht he started🤣') · Zakazaka ('Y'all rage baited him😭')."
+    },
+    {
+      "id": "founding-father",
+      "title": "The Founding Father Award",
+      "icon": "🏛️",
+      "winner": "Lol Complain",
+      "nominees": [
+        "Sibonelo_Kheswa",
+        "Lesele",
+        "Rosey"
+      ],
+      "stat": "Founded 2026/01/25",
+      "confidence": "High",
+      "reason": "Without Lol Complain pressing 'Create Group' on January 25, 2026, none of these 56,723 messages, friendships, or legends would exist. Founder status is permanent — even without admin rights.",
+      "evidence": "System event 2026/01/25 20:32: 'Lol Complain created group \"Akatsuki FC\".'"
+    },
+    {
+      "id": "rebrand-menace",
+      "title": "The Rebrand Menace",
+      "icon": "🔄",
+      "winner": "Sibonelo_Kheswa",
+      "nominees": [
+        "Lesele",
+        "Lol Complain"
+      ],
+      "stat": "3 of 5 group renames",
+      "confidence": "High",
+      "reason": "Responsible for 'Fakenaldo's Group.' (lasted 2 minutes), 'Don't tag Lol Complain Fc' (lasted 11 minutes), and the iconic final rebrand to 'The Unfiltered XI' on Dec 28.",
+      "evidence": "System events: 2026/10/12 18:43 · 2026/12/18 15:26 · 2026/12/28 22:26."
+    },
+    {
+      "id": "dynamic-duo",
+      "title": "The Dynamic Duo Award",
+      "icon": "⚡",
+      "winner": "Sibonelo_Kheswa & Lesele",
+      "nominees": [
+        "Sibonelo & Zakazaka",
+        "Sibonelo & New Here",
+        "Lesele & New Here"
+      ],
+      "stat": "4,261 rapid exchanges",
+      "confidence": "High",
+      "reason": "The undisputed engine of the chat — 4,261 back-and-forth messages within 2 minutes of each other across six months, plus birthday alarms at 00:08 and 05:46.",
+      "evidence": "4,261 consecutive replies within 2 min (1,408 more than #2 duo Sibonelo & Zakazaka)."
+    },
+    {
+      "id": "comeback-king",
+      "title": "The Comeback King (3× Exit)",
+      "icon": "🚪",
+      "winner": "~ Alain",
+      "nominees": [
+        "Lol Complain",
+        "Meta AI",
+        "Mogau"
+      ],
+      "stat": "Left 3 separate times",
+      "confidence": "High",
+      "reason": "Honourable nod to Lol Complain's Dec 18 return — but system events prove '~ Alain' left this chat THREE separate times in August alone (Aug 16, Aug 25, Aug 30). Hall of Fame revolving-door energy.",
+      "evidence": "System events: 2026/08/16 21:58 · 2026/08/25 19:19 · 2026/08/30 14:01."
+    },
+    {
       "id": "main-character",
-      "title": "The Main Character Award",
+      "title": "Main Character & Ironman",
       "icon": "👑",
       "winner": "Sibonelo_Kheswa",
       "nominees": [
         "Lesele",
         "Zakazaka",
-        "New Here"
+        "Rosey"
       ],
-      "stat": "14,499 msgs (25.6%)",
+      "stat": "14,499 msgs · 193/194 days",
       "confidence": "High",
-      "reason": "Accounted for over a quarter of every message in the group across all 194 active days — and anchored 4 of the top 5 conversation pairs.",
-      "evidence": "14,499 total messages · 194/194 active days · 4,261 quick exchanges with Lesele."
+      "reason": "Missed literally ONE calendar day across six months (corrected from 194/194!). Accounted for 25.6% of all group messages and kept the energy alive every single week.",
+      "evidence": "14,499 total messages · 193/194 active days."
     },
     {
       "id": "media-merchant",
@@ -874,23 +963,8 @@ window.WRAPPED_DATA = {
       ],
       "stat": "4,331 media (42.3%)",
       "confidence": "High",
-      "reason": "Out-posted every single person in raw media placeholders — nearly half of his entire presence was images, videos, GIFs, or stickers.",
-      "evidence": "4,331 media placeholders out of 10,228 messages (42.3% media rate)."
-    },
-    {
-      "id": "rage-bait-champion",
-      "title": "Rage Bait Champion",
-      "icon": "🔥",
-      "winner": "~ Keagan",
-      "nominees": [
-        "Rosey",
-        "Sibonelo_Kheswa",
-        "David"
-      ],
-      "stat": "2.15% spicy-term rate",
-      "confidence": "Medium-High",
-      "reason": "Not based on raw volume! Among all 1,000+ message regulars, Keagan posted the highest rate of provocative/rage-bait terminology per text message — pure surgical provocation.",
-      "evidence": "21 rage-term hits in 978 text messages (2.15% rate) + '3v1 and YAMAL decided he wants to be the middle man and got his ass nutmegged' (2026/10/26)."
+      "reason": "Nearly half of everything Lesele sent wasn't even text — pure stickers, screenshots, videos, and memes deployed with surgical comedic timing.",
+      "evidence": "4,331 exact '<Media omitted>' placeholders out of 10,228 messages."
     },
     {
       "id": "one-man-podcast",
@@ -904,8 +978,8 @@ window.WRAPPED_DATA = {
       ],
       "stat": "6.78 words/message",
       "confidence": "High",
-      "reason": "When Rosey types, he doesn't send 'fr' — he delivers full essays, match analyses, and surgical football roasts.",
-      "evidence": "6.78 avg words/text across 3,395 text messages · 'More delusional than arsenal fans🥀' (2026/12/02)."
+      "reason": "Consistent winner across word-count checks. When Rosey types, he delivers full match essays and iconic roasts like 'More delusional than arsenal fans🥀'.",
+      "evidence": "6.78 avg words/text across 3,395 pure-text messages."
     },
     {
       "id": "emoji-addict",
@@ -919,23 +993,39 @@ window.WRAPPED_DATA = {
       ],
       "stat": "1.48 emojis/text",
       "confidence": "High",
-      "reason": "Averaged nearly 1.5 emojis for every single written message — ahead of every other active member in the archive.",
-      "evidence": "3,082 emojis across 2,085 text messages (1.48 emojis/msg) · Also founded Akatsuki FC on Jan 25, 2026."
+      "reason": "Recalculated consistently across pure-text messages (min 100 texts): Lol Complain (1.48/msg) beats Zakazaka (1.36/msg) and New Here (1.34/msg).",
+      "evidence": "3,082 emojis across 2,085 pure-text messages."
     },
     {
       "id": "late-night-ceo",
-      "title": "Late-Night CEO",
+      "title": "Late-Night CEO (22:00–04:59)",
       "icon": "🌙",
-      "winner": "~ Keagan",
+      "winner": "Sibonelo_Kheswa",
       "nominees": [
         "New Here",
-        "Sibonelo_Kheswa",
-        "Lol Complain"
+        "Lesele",
+        "~ €Lero¥",
+        "~ Keagan"
       ],
-      "stat": "15.4% after 10 PM",
+      "stat": "1,644 night msgs · 8.5/night",
       "confidence": "High",
-      "reason": "By share of activity between 22:00 and 04:59, Keagan takes the night shift crown, just edging out New Here (14.7%).",
-      "evidence": "216 of 1,406 messages sent between 22:00 and 04:59 (15.4%)."
+      "reason": "Fairly adjusted for join dates! Sibonelo led the entire 194-day graveyard shift ahead of New Here (944, 4.9/night) and Lesele (911, 4.7/night).",
+      "evidence": "1,644 messages sent 22:00–04:59 across 194 days."
+    },
+    {
+      "id": "night-shift-rookie",
+      "title": "After-Hours Rookie",
+      "icon": "🦉",
+      "winner": "~ Keagan",
+      "nominees": [
+        "~ €Lero¥",
+        "New Here",
+        "~ 🐆ツ"
+      ],
+      "stat": "15.4% night share in 65d",
+      "confidence": "High",
+      "reason": "Joined October 26 and immediately logged the highest percentage of late-night activity of any 1,000+ message member (15.4%).",
+      "evidence": "First seen 2026/10/26 · 216 of 1,406 messages after 10 PM."
     },
     {
       "id": "edit-perfectionist",
@@ -949,8 +1039,8 @@ window.WRAPPED_DATA = {
       ],
       "stat": "134 edited messages",
       "confidence": "High",
-      "reason": "No typos survive Zakazaka's revision department. Led the entire group in edited messages by a massive 54-message margin.",
-      "evidence": "134 '<This message was edited>' indicators vs #2 New Here (80)."
+      "reason": "Beat #2 New Here (80) by 54 edited messages — proof that typos don't stand a chance on Zakazaka's watch.",
+      "evidence": "134 '<This message was edited>' indicators."
     },
     {
       "id": "delete-assassin",
@@ -964,8 +1054,8 @@ window.WRAPPED_DATA = {
       ],
       "stat": "88 deleted (6.3%)",
       "confidence": "High",
-      "reason": "Dropped 88 deleted messages — more than anyone else in the entire archive, including members with 10x more total messages.",
-      "evidence": "88 deleted messages out of 1,387 total (6.3% delete rate)."
+      "reason": "Dropped 88 deleted messages — more than members with 10× his volume. Hit send, second-guessed, erased history.",
+      "evidence": "88 deleted indicators out of 1,387 messages."
     },
     {
       "id": "night-grind-mvp",
@@ -979,12 +1069,57 @@ window.WRAPPED_DATA = {
       ],
       "stat": "6,418 msgs · 944 late-night",
       "confidence": "High",
-      "reason": "Second-highest late-night message count in the whole group (944), second-highest essay length (6.38 words/msg), and unstoppable energy even on 'burger king net'.",
-      "evidence": "6,418 messages · 203 messages on Nov 5 (busiest day) · 'Yeah, and i have burger king net 🤣' (2026/08/27)."
+      "reason": "Second-highest late-night count (944), 203 messages on Nov 5 (busiest day), and delivered the immortal 'Our time to rule 🙌' on Dec 28.",
+      "evidence": "2026/12/28 22:33 · 2026/08/27 'burger king net 🤣'."
+    },
+    {
+      "id": "late-season-rookie",
+      "title": "Late-Season Speedrun",
+      "icon": "🚀",
+      "winner": "~ €Lero¥",
+      "nominees": [
+        "~ Keagan",
+        "New Here",
+        "Zakazaka"
+      ],
+      "stat": "3,945 msgs in 4 months",
+      "confidence": "High",
+      "reason": "Zero messages in June, July, or August — entered September 27 and stormed straight to #5 overall.",
+      "evidence": "Jun 0 · Jul 0 · Aug 0 · Sep 189 · Oct 989 · Nov 1,565 · Dec 1,202."
+    },
+    {
+      "id": "unexpected-main-char",
+      "title": "Unexpected Main Character",
+      "icon": "🎯",
+      "winner": "David",
+      "nominees": [
+        "Dylan? (Unresolved)",
+        "~ Sthupha",
+        "MESSI"
+      ],
+      "stat": "267 msgs · Day 2 classic",
+      "confidence": "Medium-High",
+      "reason": "Just 267 messages all year — yet fired the archive's opening shot on Day 2 ('Typical pessi fan💀') that set the tone for six months.",
+      "evidence": "2026/06/22 verbatim message."
+    },
+    {
+      "id": "wifi-survivor",
+      "title": "The Lag & Wi-Fi Survivor",
+      "icon": "📶",
+      "winner": "Zakazaka",
+      "nominees": [
+        "Sibonelo_Kheswa",
+        "New Here",
+        "~ €Lero¥"
+      ],
+      "stat": "24 network/lag mentions",
+      "confidence": "High",
+      "reason": "Battled constant lag and signal drama while still climbing to #3 overall with 7,306 messages.",
+      "evidence": "24 verified lag/network/data mentions."
     },
     {
       "id": "ghost-cameo",
-      "title": "The Legendary Ghost Cameo",
+      "title": "Legendary Ghost Cameo",
       "icon": "👻",
       "winner": "~ Onako",
       "nominees": [
@@ -994,38 +1129,8 @@ window.WRAPPED_DATA = {
       ],
       "stat": "1 message total",
       "confidence": "High",
-      "reason": "Walked into a 56,723-message thunderstorm, dropped exactly one verified message, and vanished like a mythical figure.",
-      "evidence": "1 total message recorded across the 194-day archive."
-    },
-    {
-      "id": "late-season-rookie",
-      "title": "Late-Season Speedrun Award",
-      "icon": "🚀",
-      "winner": "~ €Lero¥",
-      "nominees": [
-        "New Here",
-        "~ Keagan",
-        "Zakazaka"
-      ],
-      "stat": "3,945 msgs in 4 months",
-      "confidence": "High",
-      "reason": "Zero messages in June, July, or August — then debuted in September and somehow finished #5 overall in the entire group.",
-      "evidence": "Monthly split: Jun 0 · Jul 0 · Aug 0 · Sep 189 · Oct 989 · Nov 1,565 · Dec 1,202."
-    },
-    {
-      "id": "birthday-mvp",
-      "title": "First-On-The-Scene Award",
-      "icon": "🎂",
-      "winner": "Sibonelo_Kheswa",
-      "nominees": [
-        "Lesele",
-        "Rosey",
-        "~ Dylan 67"
-      ],
-      "stat": "00:08 AM birthday alarm",
-      "confidence": "Medium-High",
-      "reason": "Beat everyone by waking up the whole group at 00:08 AM with '@all' for Lesele's birthday — rivaled by Lesele hitting Sibonelo's birthday at 05:46 AM sharp.",
-      "evidence": "2026/09/23 00:08 ('@Lesele Happy Birthday Son') & 2026/09/23 00:09 ('@all')."
+      "reason": "Dropped a single verified message across 194 days of chaos and disappeared into folklore.",
+      "evidence": "1 total message in the full archive."
     }
   ],
   "members": [
@@ -3366,11 +3471,253 @@ window.WRAPPED_DATA = {
     }
   ],
   "identity_notes": [
-    "Date distinction: Group created January 25, 2026 ('Akatsuki FC'). Exported archive runs June 20, 2026 to December 30, 2026 (194 calendar days).",
-    "Streak verified: All 194 calendar days between 2026-06-20 and 2026-12-30 contain at least 1 member message (0 missing days).",
-    "Totals audited: 56,723 member messages (135 system events excluded) = 39,949 pure text + 16,458 exact media placeholders + 316 deleted messages (plus 685 edited indicators inside text messages).",
-    "41 sender IDs ≠ 41 unique humans: 19 screenshot-verified unsaved IDs, 12 archive/saved labels, 1 flagged discrepancy ('Dylan? (Unresolved)'), 8 unresolved IDs ('Unknown Member 01–08'), and 1 AI bot ('Meta AI').",
-    "Dylan & Dawid held separate: Dylan discrepancy is never silently merged; saved 'Dawid' (73 msgs) and '~ Dawid (Unsaved)' (401 msgs) remain separate pending confirmation.",
-    "Privacy locked: Zero full phone numbers, zero raw chat histories, and zero sensitive personal disclosures appear in any website file."
+    "Source separation: System events (e.g. Jan 25 founding, Dec 18 Lol Complain departure, Dec 28 rebrand) are strictly separated from conversational claims (e.g. admin-removal jokes and 'owner stepped down' banter).",
+    "Streak verified: Group active on 194/194 calendar days (Jun 20 – Dec 30, 2026, 0 silent days). Sibonelo_Kheswa individually active on 193/194 days (corrected from 194/194).",
+    "Exact totals: 56,723 member messages (135 system events excluded) = 39,949 pure text + 16,458 media placeholders + 316 deleted (+ 685 edited indicators).",
+    "41 sender IDs ≠ 41 confirmed unique humans: 19 screenshot-verified unsaved IDs, 12 saved/archive labels, 1 flagged discrepancy ('Dylan? (Unresolved)'), 8 unresolved IDs ('Unknown Member 01–08'), and 1 bot ('Meta AI').",
+    "Privacy locked: Zero phone numbers, zero raw chat dumps, and zero sensitive personal disclosures appear in any file."
+  ],
+  "eras": [
+    {
+      "era": "ERA 01 · JAN – JUN 2026",
+      "title": "The Akatsuki FC Genesis",
+      "desc": "Founded Jan 25 by Lol Complain. Export begins Jun 20 with Meta AI repeatedly joining/leaving and the 'German WhatsApp' saga."
+    },
+    {
+      "era": "ERA 02 · JUL – AUG 2026",
+      "title": "Peak Chaos & Tournament Drama",
+      "desc": "August hits 11,446 messages (highest month of the year), the 69-msg/5-min burst (Aug 4), 'Lil Judas' drama (Aug 28), and 'I found La Peace' (Aug 29)."
+    },
+    {
+      "era": "ERA 03 · SEP – OCT 2026",
+      "title": "Birthdays, €Lero¥ & The Retirement",
+      "desc": "Sept 18 & 23 birthday blitzes, ~ €Lero¥ arrives and storms to #5 overall, the 1-minute name coup (Oct 12), and the Oct 26 'Rage-Bait Retirement' + 565-msg marathon."
+    },
+    {
+      "era": "ERA 04 · NOV – DEC 27",
+      "title": "The Founder Walkout & Ownership Saga",
+      "desc": "Nov 5 sets the all-time day record (1,032 msgs). Dec 18: Lol Complain leaves his own group after teasing, gets added back, and begs for admin. Dec 22–23: ownership chaos."
+    },
+    {
+      "era": "ERA 05 · DEC 28 – 30",
+      "title": "The New World Order",
+      "desc": "Dec 28 at 22:26 — 'Akatsuki is some anime shii' gives way to 'THE UNFILTERED XI'. New Here seals it: 'Our time to rule 🙌'."
+    }
+  ],
+  "lore_stories": [
+    {
+      "id": "founding",
+      "title": "THE FOUNDING OF AKATSUKI FC",
+      "date": "2026/01/25 · 20:32",
+      "tag": "SYSTEM EVENT · ORIGIN",
+      "summary": "Nearly five months before the exported message log even started, one system event created the entire universe.",
+      "dialogue": [
+        {
+          "sender": "WhatsApp System",
+          "time": "20:32",
+          "text": "Lol Complain created group \"Akatsuki FC\"."
+        }
+      ]
+    },
+    {
+      "id": "retirement",
+      "title": "THE RAGE-BAIT RETIREMENT (THAT LASTED 13 HOURS)",
+      "date": "2026/10/26",
+      "tag": "RAGE BAIT LORE",
+      "summary": "Sibonelo announced his retirement from the rage-baiting industry at 09:01 AM. By 21:55 that same night, he was back preaching the craft.",
+      "dialogue": [
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "09:01",
+          "text": "I left the ragebaiting industry 😹"
+        },
+        {
+          "sender": "~ Keagan",
+          "time": "09:05",
+          "text": "That's good news not gonna lie, used to ragebate the shit out of me😭🤣✌️"
+        },
+        {
+          "sender": "Zakazaka",
+          "time": "09:05",
+          "text": "Its a sad sad day as la cashwa announces his retirement from rage baiting"
+        },
+        {
+          "sender": "~ Keagan",
+          "time": "09:17",
+          "text": "We got @Sibonelo_Kheswa coming out of retirement before gta6😭✌️"
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "21:55",
+          "text": "@all master the art of ragebait"
+        }
+      ]
+    },
+    {
+      "id": "walkout",
+      "title": "THE FOUNDER WALKED OUT",
+      "date": "2026/12/18 · 15:26 – 15:46",
+      "tag": "SYSTEM EVENT + DRAMA",
+      "summary": "After an 11-minute rename to 'Don't tag Lol Complain Fc' and relentless teasing, the founder literally left the group he created — then got added straight back.",
+      "dialogue": [
+        {
+          "sender": "WhatsApp System",
+          "time": "15:26",
+          "text": "You changed the group name from \"Akatsuki Fc\" to \"Don't tag Lol Complain Fc\"."
+        },
+        {
+          "sender": "WhatsApp System",
+          "time": "15:37",
+          "text": "Lol Complain changed the group name from \"Don't tag Lol Complain Fc\" to \"Akatsuki FC\"."
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "15:42",
+          "text": "Don't tag him also he hates that, #weRespectHim"
+        },
+        {
+          "sender": "Lesele",
+          "time": "15:43",
+          "text": "This is pure ragebait"
+        },
+        {
+          "sender": "WhatsApp System",
+          "time": "15:43",
+          "text": "Lol Complain left."
+        },
+        {
+          "sender": "Rosey",
+          "time": "15:44",
+          "text": "He left kak tht he started🤣"
+        },
+        {
+          "sender": "Zakazaka",
+          "time": "15:45",
+          "text": "Y'all rage baited him😭"
+        },
+        {
+          "sender": "Lesele",
+          "time": "15:45",
+          "text": "Awe lol complain"
+        }
+      ]
+    },
+    {
+      "id": "admin-saga",
+      "title": "THE ADMIN POSITION CONTROVERSY",
+      "date": "2026/12/18 · 15:49 – 16:17",
+      "tag": "GROUP GOVERNANCE",
+      "summary": "No official admin-removal system event exists in the export — only pure democratic chaos as Lol Complain fought for his badge back.",
+      "dialogue": [
+        {
+          "sender": "Lol Complain",
+          "time": "15:49",
+          "text": "Make me admin da big dawg"
+        },
+        {
+          "sender": "Lol Complain",
+          "time": "15:53",
+          "text": "Admin me bozayam 🙏🏽😁"
+        },
+        {
+          "sender": "Rosey",
+          "time": "16:03",
+          "text": "LIL is gonna kick us thts why he wants admin🤣"
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "16:05",
+          "text": "We didn't take his admin position so we owe no one 😹"
+        },
+        {
+          "sender": "Lol Complain",
+          "time": "16:17",
+          "text": "Great so do i get my admin spot back now 🤧💀"
+        }
+      ]
+    },
+    {
+      "id": "ownership-saga",
+      "title": "WHO ACTUALLY OWNS THIS GROUP?",
+      "date": "2026/12/22 – 12/23",
+      "tag": "GROUP POLITICS",
+      "summary": "Four days after the walkout, the group held an emergency constitutional crisis over who legally owns the chat.",
+      "dialogue": [
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "12/22 18:16",
+          "text": "Lol Someone got ragebaited and left his gc, got added back now everyone refuses to admit him😭"
+        },
+        {
+          "sender": "New Here",
+          "time": "12/22 18:28",
+          "text": "I'm not even admin😭"
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "12/22 18:41",
+          "text": "@all Wait wait, since the owner of the group stepped down... who's the owner?😭"
+        },
+        {
+          "sender": "~ €Lero¥",
+          "time": "12/22 18:41",
+          "text": "Damn yall had a owner"
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "12/23 13:51",
+          "text": "Nahh this group is Shitty since owner stepped down in anger😭"
+        },
+        {
+          "sender": "Rosey",
+          "time": "12/23 14:10",
+          "text": "It would be crazy if we had our own language and just start typing shit in other groups🤣"
+        }
+      ]
+    },
+    {
+      "id": "new-world-order",
+      "title": "THE NEW WORLD ORDER",
+      "date": "2026/12/28 · 22:26 – 22:33",
+      "tag": "SYSTEM EVENT · REBRAND",
+      "summary": "Akatsuki FC officially ended — and The Unfiltered XI was born in 7 glorious minutes.",
+      "dialogue": [
+        {
+          "sender": "WhatsApp System",
+          "time": "22:26",
+          "text": "You changed the group name from \"Akatsuki FC\" to \"The Unfiltered XI\"."
+        },
+        {
+          "sender": "Lesele",
+          "time": "22:26",
+          "text": "What is this"
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "22:29",
+          "text": "New World Domination 😹😹"
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "22:31",
+          "text": "Akatsuki is some anime shii and we don't talk about anime here😹🙌🏽"
+        },
+        {
+          "sender": "New Here",
+          "time": "22:32",
+          "text": "Yess we are Unfiltered 🤣🙌bros"
+        },
+        {
+          "sender": "Sibonelo_Kheswa",
+          "time": "22:33",
+          "text": "New world order ig😹"
+        },
+        {
+          "sender": "New Here",
+          "time": "22:33",
+          "text": "Our time to rule 🙌"
+        }
+      ]
+    }
   ]
 };
