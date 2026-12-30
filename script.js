@@ -176,7 +176,7 @@
   renderHBars("#clubsChart", D.top_clubs.slice(0, 6));
   renderHBars("#compsChart", D.top_competitions.slice(0, 5));
 
-  // 11: 20 AWARDS + LIVE SCOREBOARD
+  // 11: 33 AWARDS + LIVE SCOREBOARD
   const nomShown = new Set(), revealed = new Set();
   function renderScoreboard() {
     $("#revealedCount").textContent = `${revealed.size} / ${D.awards.length} revealed`;
@@ -187,7 +187,11 @@
     const tally = {};
     D.awards.forEach((a) => {
       if (!revealed.has(a.id)) return;
-      tally[a.winner] = (tally[a.winner] || 0) + 1;
+      if (a.winner.includes(" & ")) {
+        a.winner.split(" & ").forEach((p) => { tally[p.trim()] = (tally[p.trim()] || 0) + 1; });
+      } else {
+        tally[a.winner] = (tally[a.winner] || 0) + 1;
+      }
     });
     const sorted = Object.entries(tally).sort((a, b) => b[1] - a[1]);
     $("#scoreboardList").innerHTML = sorted.map(([w, cnt]) => `
@@ -284,8 +288,10 @@
     const mLabels = ["JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
     const mMax = Math.max(1, ...(x.monthly || [0]));
     (x.monthly || []).forEach((val, i) => {
-      const xPos = 90 + i * 130, barH = Math.max(8, Math.round((val / mMax) * 150));
-      ctx.fillStyle = "#10f587"; ctx.fillRect(xPos, 1085 - barH, 86, barH);
+      const xPos = 90 + i * 130;
+      const barH = val === 0 ? 3 : Math.max(8, Math.round((val / mMax) * 150));
+      ctx.fillStyle = val === 0 ? "rgba(156, 179, 165, 0.35)" : "#10f587";
+      ctx.fillRect(xPos, 1085 - barH, 86, barH);
       ctx.fillStyle = "#9cb3a5"; ctx.font = "bold 22px system-ui, sans-serif"; ctx.fillText(mLabels[i], xPos + 16, 1120);
     });
     if (myAwards.length) {
@@ -306,7 +312,7 @@
     if (!x) return;
     const total = Math.max(1, x.morning + x.afternoon + x.evening + x.night);
     const pM = (x.morning / total) * 100, pA = (x.afternoon / total) * 100, pE = (x.evening / total) * 100, pN = (x.night / total) * 100;
-    const myAwards = D.awards.filter((a) => a.winner === x.name || a.winner.includes(x.name + " &") || a.winner.includes("& " + x.name));
+    const myAwards = D.awards.filter((a) => a.winner === x.name || a.winner.startsWith(x.name + " &") || a.winner.endsWith("& " + x.name));
     const moLabels = ["J", "J", "A", "S", "O", "N", "D"];
     const moMax = Math.max(1, ...(x.monthly || [0]));
     $("#modalContent").innerHTML = `

@@ -8,7 +8,7 @@ A mobile-first, Spotify-Wrapped-inspired interactive website built with pure **H
 
 ## Project Structure
 
-- `index.html` — All 11 interactive chapters
+- `index.html` — All 13 interactive chapters (including Group Lore documentary replays, 33 audited awards, and downloadable PNG member cards)
 - `style.css` — Mobile-first dark emerald, neon green, gold, and crimson design system
 - `script.js` — Animated counters, charts, tabbed leaderboards, dramatic award reveals, member profile modals, and copyable share cards
 - `data.js` — Preloaded privacy-safe dataset (works offline and via `file://` with zero CORS issues)

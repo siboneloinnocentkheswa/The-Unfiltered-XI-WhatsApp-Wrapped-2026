@@ -893,20 +893,6 @@ window.WRAPPED_DATA = {
       "evidence": "System event 2026/01/25 20:32: 'Lol Complain created group \"Akatsuki FC\".'"
     },
     {
-      "id": "rebrand-menace",
-      "title": "The Rebrand Menace",
-      "icon": "🔄",
-      "winner": "Sibonelo_Kheswa",
-      "nominees": [
-        "Lesele",
-        "Lol Complain"
-      ],
-      "stat": "3 of 5 group renames",
-      "confidence": "High",
-      "reason": "Responsible for 'Fakenaldo's Group.' (lasted 2 minutes), 'Don't tag Lol Complain Fc' (lasted 11 minutes), and the iconic final rebrand to 'The Unfiltered XI' on Dec 28.",
-      "evidence": "System events: 2026/10/12 18:43 · 2026/12/18 15:26 · 2026/12/28 22:26."
-    },
-    {
       "id": "dynamic-duo",
       "title": "The Dynamic Duo Award",
       "icon": "⚡",
@@ -920,21 +906,6 @@ window.WRAPPED_DATA = {
       "confidence": "High",
       "reason": "The undisputed engine of the chat — 4,261 back-and-forth messages within 2 minutes of each other across six months, plus birthday alarms at 00:08 and 05:46.",
       "evidence": "4,261 consecutive replies within 2 min (1,408 more than #2 duo Sibonelo & Zakazaka)."
-    },
-    {
-      "id": "comeback-king",
-      "title": "The Comeback King (3× Exit)",
-      "icon": "🚪",
-      "winner": "~ Alain",
-      "nominees": [
-        "Lol Complain",
-        "Meta AI",
-        "Mogau"
-      ],
-      "stat": "Left 3 separate times",
-      "confidence": "High",
-      "reason": "Honourable nod to Lol Complain's Dec 18 return — but system events prove '~ Alain' left this chat THREE separate times in August alone (Aug 16, Aug 25, Aug 30). Hall of Fame revolving-door energy.",
-      "evidence": "System events: 2026/08/16 21:58 · 2026/08/25 19:19 · 2026/08/30 14:01."
     },
     {
       "id": "main-character",
@@ -1118,19 +1089,258 @@ window.WRAPPED_DATA = {
       "evidence": "24 verified lag/network/data mentions."
     },
     {
-      "id": "ghost-cameo",
-      "title": "Legendary Ghost Cameo",
-      "icon": "👻",
-      "winner": "~ Onako",
+      "id": "master-baiter",
+      "title": "The Master Baiter (Co-Instigator)",
+      "icon": "🎭",
+      "winner": "Rosey",
       "nominees": [
-        "𝕁𝕒𝕪𝕪",
-        "~ Eth4n",
-        "~ Siya"
+        "Sibonelo_Kheswa",
+        "Lesele",
+        "David"
       ],
-      "stat": "1 message total",
+      "stat": "3,815 msgs · Crowned Aug 29",
       "confidence": "High",
-      "reason": "Dropped a single verified message across 194 days of chaos and disappeared into folklore.",
-      "evidence": "1 total message in the full archive."
+      "reason": "Officially dubbed 'Master Baiter' in the Aug 29 archive, delivered the sharpest commentary during the Dec 18 walkout ('He left kak tht he started🤣'), and landed the ruthless Arsenal stray.",
+      "evidence": "2026/08/29 11:03 ('he's Master Baiter') · 2026/12/18 15:44 · 2026/12/02 ('More delusional than arsenal fans🥀')."
+    },
+    {
+      "id": "unsung-engine",
+      "title": "The Unsung Engine",
+      "icon": "🔋",
+      "winner": "New Here",
+      "nominees": [
+        "Zakazaka",
+        "~ €Lero¥",
+        "Rosey"
+      ],
+      "stat": "6,418 msgs (#4 overall)",
+      "confidence": "High",
+      "reason": "Quietly racked up #4 overall volume, #2 late-night count (944), #2 on Nov 5 (203 msgs), and #2 average message length (6.38 words) — then delivered the closing anthem 'Our time to rule 🙌'.",
+      "evidence": "6,418 total messages · 203 msgs on 2026/11/05 · 2026/12/28 22:33 ('Our time to rule 🙌')."
+    },
+    {
+      "id": "enforcer-peacemaker",
+      "title": "Group Enforcer & Peacemaker",
+      "icon": "🛡️",
+      "winner": "Lesele",
+      "nominees": [
+        "Sibonelo_Kheswa",
+        "New Here",
+        "Rosey"
+      ],
+      "stat": "Reverted coup in 2 min",
+      "confidence": "High",
+      "reason": "The only member who consistently stepped in to reset order: reverted the Oct 12 'Fakenaldo's Group.' coup in 2 minutes, brought Lol Complain back on Dec 18, and coined 'I found La Peace.'",
+      "evidence": "System event 2026/10/12 18:45 · 2026/12/18 15:45 ('Awe lol complain') · 2026/08/29 ('I found La Peace.')."
+    },
+    {
+      "id": "group-narrator",
+      "title": "Official Group Narrator",
+      "icon": "📝",
+      "winner": "Zakazaka",
+      "nominees": [
+        "Rosey",
+        "Sibonelo_Kheswa",
+        "~ Keagan"
+      ],
+      "stat": "Live play-by-play legend",
+      "confidence": "Medium-High",
+      "reason": "Whenever historic chaos broke out, Zakazaka instantly gave it the caption that went straight into group lore — from the Oct 26 retirement to the Dec 18 walkout.",
+      "evidence": "2026/07/02 ('Mr rage baits twin😂💔') · 2026/10/26 09:05 ('Its a sad sad day as la cashwa announces his retirement') · 2026/12/18 15:45 ('Y'all rage baited him😭')."
+    },
+    {
+      "id": "early-bird-general",
+      "title": "The Early Bird General (05:00–08:59)",
+      "icon": "🌅",
+      "winner": "Sibonelo_Kheswa",
+      "nominees": [
+        "Zakazaka",
+        "Lesele",
+        "Lol Complain"
+      ],
+      "stat": "1,060 morning msgs",
+      "confidence": "High",
+      "reason": "Not only ran the night shift — ran sunrise too! Posted 1,060 messages between 5 AM and 9 AM, nearly DOUBLE #2 Zakazaka (540) and ahead of Lesele (460).",
+      "evidence": "1,060 verified messages sent 05:00–08:59 across the archive (vs Zakazaka 540, Lesele 460)."
+    },
+    {
+      "id": "international-legend",
+      "title": "The International Legend Award",
+      "icon": "🌍",
+      "winner": "~ Dawid (Unsaved)",
+      "nominees": [
+        "~ Davyd.m",
+        "Meta AI"
+      ],
+      "stat": "401 msgs · German WhatsApp lore",
+      "confidence": "High",
+      "reason": "Star of the unforgettable June 20 'German WhatsApp vs Meta AI' saga on Day 1 of the archive — and logged 401 verified messages across the year (note: separate saved label 'Dawid' has 73 msgs, kept separate until confirmed).",
+      "evidence": "2026/06/20 ('cause he's using German WhatsApp') · 401 messages under verified unsaved international ID."
+    },
+    {
+      "id": "instant-chemistry",
+      "title": "The Instant Chemistry Award",
+      "icon": "🤝",
+      "winner": "~ €Lero¥",
+      "nominees": [
+        "~ Keagan",
+        "Zakazaka",
+        "New Here"
+      ],
+      "stat": "2 Top-10 Duos in 95 days",
+      "confidence": "High",
+      "reason": "Joined at the end of September and somehow cracked the Top 10 fastest-replying duos TWICE — linking up for 1,330 rapid exchanges with Sibonelo (#8) and 1,082 with Zakazaka (#10).",
+      "evidence": "Top 10 pairs: Sibonelo & ~ €Lero¥ (1,330) · Zakazaka & ~ €Lero¥ (1,082)."
+    },
+    {
+      "id": "unbothered-roast-king",
+      "title": "The Low-Noise Sniper",
+      "icon": "🧊",
+      "winner": "Rosey",
+      "nominees": [
+        "David",
+        "~ Keagan",
+        "~ Sthupha"
+      ],
+      "stat": "11.0% media · 4.4% night share",
+      "confidence": "High",
+      "reason": "Lowest media ratio (11.0%) and tied-lowest late-night share (4.4%) among the Top 7 regulars — barely spams stickers, never pulls all-nighters, just drops lethal precision lines and clocks out.",
+      "evidence": "3,815 msgs · only 420 media drops · 168 night msgs · 6.78 words/msg (#1 among regulars)."
+    },
+    {
+      "id": "bronze-medal-ironman",
+      "title": "Top-3 Sticker & Emoji Loyalist",
+      "icon": "🥉",
+      "winner": "Zakazaka",
+      "nominees": [
+        "Lesele",
+        "New Here",
+        "~ €Lero¥"
+      ],
+      "stat": "7,306 msgs · 185/194 days",
+      "confidence": "High",
+      "reason": "Locked down #3 overall with 7,306 messages across 185 of 194 active days, 2,389 media drops (32.7%), and #2 emoji rate among regulars (1.36 emojis/text).",
+      "evidence": "7,306 total messages · 2,389 media placeholders · 6,632 total emojis."
+    },
+    {
+      "id": "busiest-day-finisher",
+      "title": "The Busiest-Day Workhorse",
+      "icon": "💪",
+      "winner": "New Here",
+      "nominees": [
+        "Sibonelo_Kheswa",
+        "~ €Lero¥",
+        "Lesele"
+      ],
+      "stat": "203 msgs on Nov 5 (#2)",
+      "confidence": "High",
+      "reason": "When the chat broke its all-time single-day record (1,032 messages on November 5), New Here went neck-and-neck with Sibonelo (218) by dropping 203 messages in 24 hours.",
+      "evidence": "2026/11/05 breakdown: Sibonelo 218 · New Here 203 · ~ €Lero¥ 181 · Lesele 131."
+    },
+    {
+      "id": "pure-sparkplug",
+      "title": "The Marathon Sparkplug",
+      "icon": "🧨",
+      "winner": "~ Keagan",
+      "nominees": [
+        "Sibonelo_Kheswa",
+        "New Here",
+        "Lesele"
+      ],
+      "stat": "Ignited 565-msg run",
+      "confidence": "High",
+      "reason": "Literally on the very day he first appeared (Oct 26), Keagan fueled the longest unbroken conversation session of 2026 — 565 messages straight from 18:21 to 21:55.",
+      "evidence": "2026/10/26 18:23–18:24 ('Even nutmegged YAMAL last night' / '3v1 and YAMAL...')."
+    },
+    {
+      "id": "question-merchant",
+      "title": "The Chief Interrogator (?)",
+      "icon": "❓",
+      "winner": "Sibonelo_Kheswa",
+      "nominees": [
+        "Lesele",
+        "Zakazaka",
+        "Lol Complain"
+      ],
+      "stat": "812 questions asked",
+      "confidence": "High",
+      "reason": "Kept every debate moving by firing off 812 question marks in pure text — more than 2.3× #2 Lesele (351) and over 4× #3 Zakazaka (195).",
+      "evidence": "812 pure-text messages containing '?' (vs Lesele 351, Zakazaka 195, Lol Complain 132)."
+    },
+    {
+      "id": "all-time-volume-king",
+      "title": "The Undisputed #1 Message King",
+      "icon": "📊",
+      "winner": "Sibonelo_Kheswa",
+      "nominees": [
+        "Lesele",
+        "Zakazaka",
+        "New Here"
+      ],
+      "stat": "14,499 msgs (+4,271 lead)",
+      "confidence": "High",
+      "reason": "Sent the most messages in the entire 2026 archive by a landslide — 14,499 messages (25.6% of all 56,723!), finishing 4,271 messages ahead of #2 Lesele (10,228).",
+      "evidence": "Top 4 verified counts: Sibonelo 14,499 · Lesele 10,228 · Zakazaka 7,306 · New Here 6,418."
+    },
+    {
+      "id": "exclamation-king",
+      "title": "The Exclamation Point King (!)",
+      "icon": "❗",
+      "winner": "Zakazaka",
+      "nominees": [
+        "Lesele",
+        "Sibonelo_Kheswa",
+        "Rosey"
+      ],
+      "stat": "24 messages with '!'",
+      "confidence": "High",
+      "reason": "Pure passion in punctuation form! Zakazaka led the entire group in pure-text messages using exclamation marks (!), edging out Lesele (20) and Sibonelo (14).",
+      "evidence": "24 pure-text messages with '!' (vs Lesele 20, Sibonelo 14, Rosey 12)."
+    },
+    {
+      "id": "roast-legal-counsel",
+      "title": "The Group's Legal Counsel",
+      "icon": "⚖️",
+      "winner": "Rosey",
+      "nominees": [
+        "Sibonelo_Kheswa",
+        "New Here",
+        "Lol Complain"
+      ],
+      "stat": "3,395 pure-text arguments",
+      "confidence": "High",
+      "reason": "Half of the group's legendary 'fellow lawyer' duo — brought courtroom-level precision to football debates and delivered the sharpest one-liners without relying on sticker spam.",
+      "evidence": "2026/09/18 ('Happy birthday to my fellow lawyer') · 3,395 pure texts (89.0% text ratio)."
+    },
+    {
+      "id": "sunday-clutch",
+      "title": "The Sunday & November Clutch",
+      "icon": "📅",
+      "winner": "New Here",
+      "nominees": [
+        "Sibonelo_Kheswa",
+        "Lesele",
+        "Zakazaka"
+      ],
+      "stat": "1,727 msgs in Nov · 988 Sun",
+      "confidence": "High",
+      "reason": "When the chat needed big-game energy on Sundays (the group's busiest weekday) and during November's record-breaking push, New Here clocked 1,727 messages in November alone and 988 on Sundays.",
+      "evidence": "November split: Sibonelo 2,413 · New Here 1,727 · ~ €Lero¥ 1,565 · Zakazaka 1,517."
+    },
+    {
+      "id": "late-season-duo",
+      "title": "The Late-Season Bromance Duo",
+      "icon": "🤜🤛",
+      "winner": "~ Keagan & ~ €Lero¥",
+      "nominees": [
+        "Sibonelo & Lesele",
+        "Zakazaka & ~ €Lero¥",
+        "New Here & Sibonelo"
+      ],
+      "stat": "280 rapid exchanges in 65d",
+      "confidence": "High",
+      "reason": "Both joined late (Sep 27 & Oct 26) and immediately built undeniable late-season chemistry — clocking 280 rapid back-and-forth exchanges within 2 minutes of each other in just over two months.",
+      "evidence": "280 consecutive replies <= 2 min between ~ Keagan & ~ €Lero¥ since 2026/10/26."
     }
   ],
   "members": [
