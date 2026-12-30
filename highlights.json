@@ -1,0 +1,351 @@
+{
+  "timeline": [
+    {
+      "date": "2026/01/25",
+      "title": "Akatsuki FC Is Born",
+      "desc": "Lol Complain creates the original group chat 'Akatsuki FC' (months before the exported log starts).",
+      "type": "origin"
+    },
+    {
+      "date": "2026/06/20",
+      "title": "Archive Begins + Meta AI Chaos",
+      "desc": "Exported coverage begins with Meta AI joining the chat and the unforgettable 'German WhatsApp' saga.",
+      "type": "milestone"
+    },
+    {
+      "date": "2026/06/27",
+      "title": "The Quietest Day Alive",
+      "desc": "Only 2 messages sent the entire day — the closest the group ever came to silence across 194 consecutive days.",
+      "type": "stat"
+    },
+    {
+      "date": "2026/07/07",
+      "title": "Birthday Wave #1",
+      "desc": "New Here gets roasted and celebrated simultaneously on his birthday ('unc u still younger than me tho').",
+      "type": "wholesome"
+    },
+    {
+      "date": "2026/08/04",
+      "title": "69 Messages in 5 Minutes",
+      "desc": "Peak 5-minute burst of 2026 at 18:55 — absolute keyboard meltdown.",
+      "type": "stat"
+    },
+    {
+      "date": "2026/08/28",
+      "title": "The 'Lil Judas' Incident",
+      "desc": "Tournament tension explodes into one of the group's most quoted dramatic moments.",
+      "type": "drama"
+    },
+    {
+      "date": "2026/08/29",
+      "title": "'I Found La Peace'",
+      "desc": "Lesele drops an all-time immortal line that instantly enters permanent group lore.",
+      "type": "lore"
+    },
+    {
+      "date": "2026/09/01",
+      "title": "€Lero¥ Enters The Chat",
+      "desc": "After 0 messages in Jun–Aug, ~ €Lero¥ debuts in September and storms to #5 overall with 3,945 messages.",
+      "type": "milestone"
+    },
+    {
+      "date": "2026/09/18",
+      "title": "Sibonelo's Birthday Blitz",
+      "desc": "Group members roll in from 05:46 AM sharp wishing 'Son of EA' and 'fellow lawyer' a happy birthday.",
+      "type": "wholesome"
+    },
+    {
+      "date": "2026/09/23",
+      "title": "Lesele's Midnight Birthday",
+      "desc": "Wishes begin at 00:08 AM and keep rolling all day — including 'vuka it's your birthday'.",
+      "type": "wholesome"
+    },
+    {
+      "date": "2026/10/12",
+      "title": "The 1-Minute Coup",
+      "desc": "Group renamed 'Fakenaldo's Group.' at 18:43. Lesele reverts it to 'Akatsuki Fc' at 18:45.",
+      "type": "rename"
+    },
+    {
+      "date": "2026/10/26",
+      "title": "The 565-Message Marathon",
+      "desc": "Longest continuous session of 2026: 18:21 to 21:55 straight with no 15-minute gap.",
+      "type": "stat"
+    },
+    {
+      "date": "2026/11/05",
+      "title": "Busiest Day of 2026",
+      "desc": "1,032 messages in 24 hours driven by FC Mobile shards, packs, and Roberto Baggio debates.",
+      "type": "stat"
+    },
+    {
+      "date": "2026/12/18",
+      "title": "11 Minutes of Petty",
+      "desc": "Renamed 'Don't tag Lol Complain Fc' at 15:26. Reverted by Lol Complain at 15:37.",
+      "type": "rename"
+    },
+    {
+      "date": "2026/12/28",
+      "title": "Reborn: The Unfiltered XI",
+      "desc": "At 22:26, the group officially locks in its new era as The Unfiltered XI.",
+      "type": "milestone"
+    }
+  ],
+  "wholesome_moments": [
+    {
+      "date": "2026/07/07",
+      "sender": "Rosey",
+      "tag": "BIRTHDAY ROAST-LOVE",
+      "quote": "Happy birthday unc u still younger than me tho🤣🙌",
+      "context": "Kicked off New Here's birthday thread alongside Dylan? and ~ ツ."
+    },
+    {
+      "date": "2026/07/22",
+      "sender": "Dylan? (Unresolved)",
+      "tag": "PURE SUPPORT",
+      "quote": "😂good luck champ",
+      "context": "Simple, genuine encouragement in the middle of the chat."
+    },
+    {
+      "date": "2026/09/18",
+      "sender": "Lesele",
+      "tag": "05:46 AM FIRST WISH",
+      "quote": "Happy birthday @Sibonelo_Kheswa 🥳",
+      "context": "First on the scene before sunrise, followed by ~ Dylan 67, MESSI, Rosey, ~ samkelo., ~ 🐆ツ, and ~ ツ."
+    },
+    {
+      "date": "2026/09/18",
+      "sender": "Rosey",
+      "tag": "CO-LAWYER ENERGY",
+      "quote": "Happy birthday to my fellow lawyer @Sibonelo_Kheswa now we want cake",
+      "context": "Peak friendship energy disguised as a cake demand."
+    },
+    {
+      "date": "2026/09/23",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "00:08 AM SHOUTOUT",
+      "quote": "@Lesele Happy Birthday Son😹🥳🥳🥳🥳",
+      "context": "Midnight alarm followed immediately by '@all its @Lesele's birthday'."
+    },
+    {
+      "date": "2026/09/23",
+      "sender": "~ Dylan 67",
+      "tag": "01:55 AM WAKE-UP CALL",
+      "quote": "Ebaba @Lesele vuka it's your birthday 😏",
+      "context": "Late-night energy ensuring nobody missed the celebration."
+    },
+    {
+      "date": "2026/09/23",
+      "sender": "New Here",
+      "tag": "BIRTHDAY SHIELD",
+      "quote": "Bro it's his birthday 😅give him a break",
+      "context": "Stepping in to defend the birthday boy at 23:59 before the day closed."
+    },
+    {
+      "date": "2026/10/26",
+      "sender": "Lesele",
+      "tag": "HYPE SQUAD",
+      "quote": "You cooked they are a hit 😂😂😂",
+      "context": "One of 8+ verified 'you cooked' hype moments across the archive."
+    }
+  ],
+  "random_moments": [
+    {
+      "date": "2026/06/20",
+      "sender": "New Here",
+      "tag": "SCHOOL ECONOMICS",
+      "quote": "We had 7 mill over the past 2 years and they bought KFC for our matric's and now they broke",
+      "context": "Day 1 of the archive immediately jumped from football to matric fried-chicken budgeting."
+    },
+    {
+      "date": "2026/06/20",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "TECH SUPPORT",
+      "quote": "Nothing, I cant add meta with him here... cause he's using German WhatsApp",
+      "context": "The legendary international app-version showdown with Meta AI."
+    },
+    {
+      "date": "2026/07/28",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "MOVIE NIGHT?",
+      "quote": "@all do yall know the animation movie called sausage party?🔥👀",
+      "context": "Unprovoked cinema check dropped straight into a football group chat."
+    },
+    {
+      "date": "2026/08/07",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "NETWORK LORE #1",
+      "quote": "Damn, Nandos network 😭",
+      "context": "Beginning of the group's fast-food Wi-Fi trilogy (Nando's → Burger King → KFC)."
+    },
+    {
+      "date": "2026/08/09",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "PET EMERGENCY",
+      "quote": "Erhhh not my portia😭",
+      "context": "Zero warning pivot from football banter to a Portia jumping spider reference."
+    },
+    {
+      "date": "2026/08/09",
+      "sender": "~ 🐆ツ",
+      "tag": "ANIME DETOUR",
+      "quote": "i wanted to ask ya ui goku our ue vegeta",
+      "context": "Dragon Ball power-scaling dropped casually mid-day."
+    },
+    {
+      "date": "2026/10/25",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "PREHISTORIC LORE",
+      "quote": "Was good but back in the dinosaur days, those were the days me and @Rosey rode em",
+      "context": "When 'old days' nostalgia went back 65 million years."
+    },
+    {
+      "date": "2026/12/24",
+      "sender": "Zakazaka",
+      "tag": "CHRISTMAS EVE",
+      "quote": "Bro gonna be eating Cereal with water😭😂",
+      "context": "Festive cheer, Unfiltered XI edition."
+    }
+  ],
+  "hall_of_fame": [
+    {
+      "rank": "01",
+      "title": "The 194-Day Unbroken Streak",
+      "date": "Jun 20 – Dec 30, 2026",
+      "desc": "Verified day by day: 0 silent days out of 194. Every single date saw activity, averaging 292.4 messages/day."
+    },
+    {
+      "rank": "02",
+      "title": "November 5 — Peak Madness",
+      "date": "2026/11/05",
+      "desc": "1,032 messages in 24 hours led by Sibonelo_Kheswa (218), New Here (203), and ~ €Lero¥ (181) over shards, packs & Baggio."
+    },
+    {
+      "rank": "03",
+      "title": "The 565-Message Nonstop Run",
+      "date": "2026/10/26 · 18:21–21:55",
+      "desc": "3.5 hours of continuous conversation without a single 15-minute break — ignited by Lamine Yamal nutmeg banter."
+    },
+    {
+      "rank": "04",
+      "title": "€Lero¥'s Late-Season Speedrun",
+      "date": "Sep – Dec 2026",
+      "desc": "Zero messages in June, July, or August. Appeared in September and stormed straight into the Top 5 with 3,945 messages."
+    },
+    {
+      "rank": "05",
+      "title": "The Fast-Food Wi-Fi Trilogy",
+      "date": "Aug – Dec 2026",
+      "desc": "Nando's network (Aug 7) → Burger King net (Aug 27) → KFC Wi-Fi (Dec 2). Iconic struggle cinema."
+    },
+    {
+      "rank": "06",
+      "title": "The Group Rename Civil Wars",
+      "date": "Oct 12 · Dec 18 · Dec 28",
+      "desc": "From a 1-minute coup ('Fakenaldo's Group.') to 11 minutes of petty ('Don't tag Lol Complain Fc') to The Unfiltered XI."
+    }
+  ],
+  "rage_moments": [
+    {
+      "date": "2026/06/22",
+      "sender": "David",
+      "tag": "OPENING SALVO",
+      "quote": "Typical pessi fan💀",
+      "context": "Dropped two days into the exported archive, establishing the Messi vs Ronaldo ceasefire would never hold."
+    },
+    {
+      "date": "2026/07/06",
+      "sender": "Lesele",
+      "tag": "RONALDO FATIGUE",
+      "quote": "Penaldo this penaldo that",
+      "context": "Peak exasperation during another back-and-forth GOAT debate in early July."
+    },
+    {
+      "date": "2026/07/08",
+      "sender": "Dylan? (Unresolved)",
+      "tag": "HARAMBALL DIAGNOSIS",
+      "quote": "@Lesele they should have played Haramball but they had too much confidence",
+      "context": "Direct tactical roast aimed straight at overconfident match tactics."
+    },
+    {
+      "date": "2026/08/28",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "TOURNAMENT DRAMA",
+      "quote": "YOU'RE A HYPOCRITE, lil Judas",
+      "context": "The August FC Mobile tournament scheduling clash — playful betrayal arc preserved in full caps."
+    },
+    {
+      "date": "2026/09/08",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "NICKNAME ERA",
+      "quote": "Sorry fakenaldo😭",
+      "context": "Part of the running nickname banter that briefly hijacked the group's name on October 12."
+    },
+    {
+      "date": "2026/12/02",
+      "sender": "Rosey",
+      "tag": "ARSENAL STRAY",
+      "quote": "More delusional than arsenal fans🥀",
+      "context": "Arsenal wasn't even the main topic — caught a pure December drive-by."
+    }
+  ],
+  "lol_moments": [
+    {
+      "date": "2026/06/28",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "SELF-REPORT",
+      "quote": "Ragebaited his ahh😹",
+      "context": "No denial, zero remorse, instant victory lap."
+    },
+    {
+      "date": "2026/07/02",
+      "sender": "Zakazaka",
+      "tag": "CERTIFIED",
+      "quote": "Mr rage baits twin😂💔",
+      "context": "When you see the trap coming three messages early and laugh anyway."
+    },
+    {
+      "date": "2026/07/25",
+      "sender": "Rosey",
+      "tag": "PACK LUCK",
+      "quote": "Nah u the new son of ea now🤣",
+      "context": "Instant suspicion triggered whenever someone actually packed a good card."
+    },
+    {
+      "date": "2026/08/27",
+      "sender": "New Here",
+      "tag": "WI-FI STRUGGLE #2",
+      "quote": "Yeah, and i have burger king net 🤣",
+      "context": "Honest admission about fighting lag with fast-food-tier internet."
+    },
+    {
+      "date": "2026/08/29",
+      "sender": "Lesele",
+      "tag": "IMMORTAL LORE",
+      "quote": "I found La Peace.",
+      "context": "Delivered calmly right after peak tournament chaos — became a group catchphrase."
+    },
+    {
+      "date": "2026/10/26",
+      "sender": "~ Keagan",
+      "tag": "OCT 26 SPARK",
+      "quote": "3v1 and YAMAL decided he wants to be the middle man and got his ass nutmegged 🤣",
+      "context": "Dropped at 18:24 right at the start of the 565-message nonstop marathon session."
+    },
+    {
+      "date": "2026/12/02",
+      "sender": "Sibonelo_Kheswa",
+      "tag": "WI-FI STRUGGLE #3",
+      "quote": "Yohhh, with kfc wifi😹",
+      "context": "The December finale of the fast-food internet saga."
+    }
+  ],
+  "identity_notes": [
+    "Date distinction: Group created January 25, 2026 ('Akatsuki FC'). Exported archive runs June 20, 2026 to December 30, 2026 (194 calendar days).",
+    "Streak verified: All 194 calendar days between 2026-06-20 and 2026-12-30 contain at least 1 member message (0 missing days).",
+    "Totals audited: 56,723 member messages (135 system events excluded) = 39,949 pure text + 16,458 exact media placeholders + 316 deleted messages (plus 685 edited indicators inside text messages).",
+    "41 sender IDs ≠ 41 unique humans: 19 screenshot-verified unsaved IDs, 12 archive/saved labels, 1 flagged discrepancy ('Dylan? (Unresolved)'), 8 unresolved IDs ('Unknown Member 01–08'), and 1 AI bot ('Meta AI').",
+    "Dylan & Dawid held separate: Dylan discrepancy is never silently merged; saved 'Dawid' (73 msgs) and '~ Dawid (Unsaved)' (401 msgs) remain separate pending confirmation.",
+    "Privacy locked: Zero full phone numbers, zero raw chat histories, and zero sensitive personal disclosures appear in any website file."
+  ]
+}

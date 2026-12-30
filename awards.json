@@ -1,0 +1,182 @@
+[
+  {
+    "id": "main-character",
+    "title": "The Main Character Award",
+    "icon": "👑",
+    "winner": "Sibonelo_Kheswa",
+    "nominees": [
+      "Lesele",
+      "Zakazaka",
+      "New Here"
+    ],
+    "stat": "14,499 msgs (25.6%)",
+    "confidence": "High",
+    "reason": "Accounted for over a quarter of every message in the group across all 194 active days — and anchored 4 of the top 5 conversation pairs.",
+    "evidence": "14,499 total messages · 194/194 active days · 4,261 quick exchanges with Lesele."
+  },
+  {
+    "id": "media-merchant",
+    "title": "Stickers & Media Merchant",
+    "icon": "📸",
+    "winner": "Lesele",
+    "nominees": [
+      "Sibonelo_Kheswa",
+      "Zakazaka",
+      "New Here"
+    ],
+    "stat": "4,331 media (42.3%)",
+    "confidence": "High",
+    "reason": "Out-posted every single person in raw media placeholders — nearly half of his entire presence was images, videos, GIFs, or stickers.",
+    "evidence": "4,331 media placeholders out of 10,228 messages (42.3% media rate)."
+  },
+  {
+    "id": "rage-bait-champion",
+    "title": "Rage Bait Champion",
+    "icon": "🔥",
+    "winner": "~ Keagan",
+    "nominees": [
+      "Rosey",
+      "Sibonelo_Kheswa",
+      "David"
+    ],
+    "stat": "2.15% spicy-term rate",
+    "confidence": "Medium-High",
+    "reason": "Not based on raw volume! Among all 1,000+ message regulars, Keagan posted the highest rate of provocative/rage-bait terminology per text message — pure surgical provocation.",
+    "evidence": "21 rage-term hits in 978 text messages (2.15% rate) + '3v1 and YAMAL decided he wants to be the middle man and got his ass nutmegged' (2026/10/26)."
+  },
+  {
+    "id": "one-man-podcast",
+    "title": "The One-Man Podcast",
+    "icon": "🎙️",
+    "winner": "Rosey",
+    "nominees": [
+      "New Here",
+      "Lol Complain",
+      "~ Sthupha"
+    ],
+    "stat": "6.78 words/message",
+    "confidence": "High",
+    "reason": "When Rosey types, he doesn't send 'fr' — he delivers full essays, match analyses, and surgical football roasts.",
+    "evidence": "6.78 avg words/text across 3,395 text messages · 'More delusional than arsenal fans🥀' (2026/12/02)."
+  },
+  {
+    "id": "emoji-addict",
+    "title": "Certified Emoji Addict",
+    "icon": "😹",
+    "winner": "Lol Complain",
+    "nominees": [
+      "Zakazaka",
+      "New Here",
+      "~ Sthupha"
+    ],
+    "stat": "1.48 emojis/text",
+    "confidence": "High",
+    "reason": "Averaged nearly 1.5 emojis for every single written message — ahead of every other active member in the archive.",
+    "evidence": "3,082 emojis across 2,085 text messages (1.48 emojis/msg) · Also founded Akatsuki FC on Jan 25, 2026."
+  },
+  {
+    "id": "late-night-ceo",
+    "title": "Late-Night CEO",
+    "icon": "🌙",
+    "winner": "~ Keagan",
+    "nominees": [
+      "New Here",
+      "Sibonelo_Kheswa",
+      "Lol Complain"
+    ],
+    "stat": "15.4% after 10 PM",
+    "confidence": "High",
+    "reason": "By share of activity between 22:00 and 04:59, Keagan takes the night shift crown, just edging out New Here (14.7%).",
+    "evidence": "216 of 1,406 messages sent between 22:00 and 04:59 (15.4%)."
+  },
+  {
+    "id": "edit-perfectionist",
+    "title": "The Edit-Key Perfectionist",
+    "icon": "✏️",
+    "winner": "Zakazaka",
+    "nominees": [
+      "New Here",
+      "Sibonelo_Kheswa",
+      "Rosey"
+    ],
+    "stat": "134 edited messages",
+    "confidence": "High",
+    "reason": "No typos survive Zakazaka's revision department. Led the entire group in edited messages by a massive 54-message margin.",
+    "evidence": "134 '<This message was edited>' indicators vs #2 New Here (80)."
+  },
+  {
+    "id": "delete-assassin",
+    "title": "The Delete-Button Ninja",
+    "icon": "🥷",
+    "winner": "~ 🐆ツ",
+    "nominees": [
+      "Sibonelo_Kheswa",
+      "Zakazaka",
+      "~ €Lero¥"
+    ],
+    "stat": "88 deleted (6.3%)",
+    "confidence": "High",
+    "reason": "Dropped 88 deleted messages — more than anyone else in the entire archive, including members with 10x more total messages.",
+    "evidence": "88 deleted messages out of 1,387 total (6.3% delete rate)."
+  },
+  {
+    "id": "night-grind-mvp",
+    "title": "The Night-Grind MVP",
+    "icon": "⚡",
+    "winner": "New Here",
+    "nominees": [
+      "~ €Lero¥",
+      "Rosey",
+      "Lol Complain"
+    ],
+    "stat": "6,418 msgs · 944 late-night",
+    "confidence": "High",
+    "reason": "Second-highest late-night message count in the whole group (944), second-highest essay length (6.38 words/msg), and unstoppable energy even on 'burger king net'.",
+    "evidence": "6,418 messages · 203 messages on Nov 5 (busiest day) · 'Yeah, and i have burger king net 🤣' (2026/08/27)."
+  },
+  {
+    "id": "ghost-cameo",
+    "title": "The Legendary Ghost Cameo",
+    "icon": "👻",
+    "winner": "~ Onako",
+    "nominees": [
+      "𝕁𝕒𝕪𝕪",
+      "~ Eth4n",
+      "~ Siya"
+    ],
+    "stat": "1 message total",
+    "confidence": "High",
+    "reason": "Walked into a 56,723-message thunderstorm, dropped exactly one verified message, and vanished like a mythical figure.",
+    "evidence": "1 total message recorded across the 194-day archive."
+  },
+  {
+    "id": "late-season-rookie",
+    "title": "Late-Season Speedrun Award",
+    "icon": "🚀",
+    "winner": "~ €Lero¥",
+    "nominees": [
+      "New Here",
+      "~ Keagan",
+      "Zakazaka"
+    ],
+    "stat": "3,945 msgs in 4 months",
+    "confidence": "High",
+    "reason": "Zero messages in June, July, or August — then debuted in September and somehow finished #5 overall in the entire group.",
+    "evidence": "Monthly split: Jun 0 · Jul 0 · Aug 0 · Sep 189 · Oct 989 · Nov 1,565 · Dec 1,202."
+  },
+  {
+    "id": "birthday-mvp",
+    "title": "First-On-The-Scene Award",
+    "icon": "🎂",
+    "winner": "Sibonelo_Kheswa",
+    "nominees": [
+      "Lesele",
+      "Rosey",
+      "~ Dylan 67"
+    ],
+    "stat": "00:08 AM birthday alarm",
+    "confidence": "Medium-High",
+    "reason": "Beat everyone by waking up the whole group at 00:08 AM with '@all' for Lesele's birthday — rivaled by Lesele hitting Sibonelo's birthday at 05:46 AM sharp.",
+    "evidence": "2026/09/23 00:08 ('@Lesele Happy Birthday Son') & 2026/09/23 00:09 ('@all')."
+  }
+]

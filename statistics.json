@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "total_messages": 56723,
+    "system_events": 135,
+    "unique_senders": 41,
+    "media_total": 16458,
+    "deleted_total": 316,
+    "edited_total": 685,
+    "span_days": 194,
+    "active_days": 194,
+    "longest_streak": 194,
+    "avg_daily": 292.4,
+    "busiest_day": {
+      "date": "2026/11/05",
+      "count": 1032
+    },
+    "quietest_day": {
+      "date": "2026/06/27",
+      "count": 2
+    },
+    "best_session": {
+      "count": 565,
+      "start": "2026/10/26 18:21",
+      "end": "2026/10/26 21:55"
+    },
+    "peak_5min": {
+      "bucket": "2026/08/04 18:55",
+      "count": 69
+    },
+    "first_date": "2026-06-20",
+    "last_date": "2026-12-30",
+    "group_created_date": "2026-01-25",
+    "archive_start_date": "2026-06-20",
+    "archive_end_date": "2026-12-30",
+    "missing_days": 0,
+    "streak_verified": true,
+    "pure_text_messages": 39949,
+    "media_exact_count": 16458,
+    "media_pct": 29.0,
+    "identity_breakdown": {
+      "total_sender_ids": 41,
+      "verified_unsaved_ids": 19,
+      "archive_named_ids": 12,
+      "flagged_discrepancy": 1,
+      "unresolved_ids": 8,
+      "bots": 1
+    }
+  },
+  "months": [
+    {
+      "month": "2026/06",
+      "count": 1704,
+      "days": 11,
+      "avg_daily": 154.9,
+      "mom_pct": null
+    },
+    {
+      "month": "2026/07",
+      "count": 6931,
+      "days": 31,
+      "avg_daily": 223.6,
+      "mom_pct": 44.4
+    },
+    {
+      "month": "2026/08",
+      "count": 11446,
+      "days": 31,
+      "avg_daily": 369.2,
+      "mom_pct": 65.1
+    },
+    {
+      "month": "2026/09",
+      "count": 7045,
+      "days": 30,
+      "avg_daily": 234.8,
+      "mom_pct": -36.4
+    },
+    {
+      "month": "2026/10",
+      "count": 10169,
+      "days": 31,
+      "avg_daily": 328.0,
+      "mom_pct": 39.7
+    },
+    {
+      "month": "2026/11",
+      "count": 10411,
+      "days": 30,
+      "avg_daily": 347.0,
+      "mom_pct": 5.8
+    },
+    {
+      "month": "2026/12",
+      "count": 9017,
+      "days": 30,
+      "avg_daily": 300.6,
+      "mom_pct": -13.4
+    }
+  ],
+  "activity_distribution": [
+    {
+      "tier": "10,000+",
+      "count": 2,
+      "desc": "Nonstop anchors"
+    },
+    {
+      "tier": "2,000–9,999",
+      "count": 5,
+      "desc": "Core regulars"
+    },
+    {
+      "tier": "500–1,999",
+      "count": 4,
+      "desc": "Active squad"
+    },
+    {
+      "tier": "100–499",
+      "count": 10,
+      "desc": "Steady contributors"
+    },
+    {
+      "tier": "10–99",
+      "count": 11,
+      "desc": "Occasional voices"
+    },
+    {
+      "tier": "1–9",
+      "count": 9,
+      "desc": "Cameos & ghosts"
+    }
+  ],
+  "hours": [
+    {
+      "hour": 0,
+      "count": 898
+    },
+    {
+      "hour": 1,
+      "count": 444
+    },
+    {
+      "hour": 2,
+      "count": 182
+    },
+    {
+      "hour": 3,
+      "count": 161
+    },
+    {
+      "hour": 4,
+      "count": 90
+    },
+    {
+      "hour": 5,
+      "count": 270
+    },
+    {
+      "hour": 6,
+      "count": 821
+    },
+    {
+      "hour": 7,
+      "count": 936
+    },
+    {
+      "hour": 8,
+      "count": 1762
+    },
+    {
+      "hour": 9,
+      "count": 3070
+    },
+    {
+      "hour": 10,
+      "count": 3054
+    },
+    {
+      "hour": 11,
+      "count": 2590
+    },
+    {
+      "hour": 12,
+      "count": 2475
+    },
+    {
+      "hour": 13,
+      "count": 2634
+    },
+    {
+      "hour": 14,
+      "count": 2726
+    },
+    {
+      "hour": 15,
+      "count": 3291
+    },
+    {
+      "hour": 16,
+      "count": 3312
+    },
+    {
+      "hour": 17,
+      "count": 4294
+    },
+    {
+      "hour": 18,
+      "count": 4810
+    },
+    {
+      "hour": 19,
+      "count": 5230
+    },
+    {
+      "hour": 20,
+      "count": 5773
+    },
+    {
+      "hour": 21,
+      "count": 3906
+    },
+    {
+      "hour": 22,
+      "count": 2272
+    },
+    {
+      "hour": 23,
+      "count": 1722
+    }
+  ],
+  "weekdays": [
+    {
+      "day": "Monday",
+      "count": 8273
+    },
+    {
+      "day": "Tuesday",
+      "count": 8111
+    },
+    {
+      "day": "Wednesday",
+      "count": 7740
+    },
+    {
+      "day": "Thursday",
+      "count": 9842
+    },
+    {
+      "day": "Friday",
+      "count": 5442
+    },
+    {
+      "day": "Saturday",
+      "count": 7095
+    },
+    {
+      "day": "Sunday",
+      "count": 10220
+    }
+  ],
+  "top_emojis": [
+    {
+      "emoji": "😹",
+      "count": 8942
+    },
+    {
+      "emoji": "😭",
+      "count": 7095
+    },
+    {
+      "emoji": "🤣",
+      "count": 6088
+    },
+    {
+      "emoji": "😂",
+      "count": 4125
+    },
+    {
+      "emoji": "😅",
+      "count": 2204
+    },
+    {
+      "emoji": "🔥",
+      "count": 2095
+    },
+    {
+      "emoji": "🙌",
+      "count": 2047
+    },
+    {
+      "emoji": "💔",
+      "count": 1237
+    },
+    {
+      "emoji": "🏽",
+      "count": 1222
+    },
+    {
+      "emoji": "💀",
+      "count": 871
+    },
+    {
+      "emoji": "🏼",
+      "count": 504
+    },
+    {
+      "emoji": "👀",
+      "count": 436
+    }
+  ],
+  "top_clubs": [
+    {
+      "name": "PSG",
+      "count": 119
+    },
+    {
+      "name": "Man United",
+      "count": 63
+    },
+    {
+      "name": "Real Madrid",
+      "count": 60
+    },
+    {
+      "name": "Barcelona",
+      "count": 56
+    },
+    {
+      "name": "Man City",
+      "count": 56
+    },
+    {
+      "name": "Liverpool",
+      "count": 40
+    },
+    {
+      "name": "Arsenal",
+      "count": 25
+    },
+    {
+      "name": "Bayern",
+      "count": 10
+    },
+    {
+      "name": "Chelsea",
+      "count": 9
+    },
+    {
+      "name": "Inter",
+      "count": 7
+    }
+  ],
+  "top_competitions": [
+    {
+      "name": "FC Mobile / EA FC",
+      "count": 806
+    },
+    {
+      "name": "Premier League",
+      "count": 123
+    },
+    {
+      "name": "Ballon d'Or",
+      "count": 87
+    },
+    {
+      "name": "World Cup",
+      "count": 81
+    },
+    {
+      "name": "Champions League",
+      "count": 79
+    },
+    {
+      "name": "La Liga",
+      "count": 9
+    },
+    {
+      "name": "AFCON / Bafana",
+      "count": 2
+    },
+    {
+      "name": "Europa League",
+      "count": 1
+    }
+  ],
+  "top_players": [
+    {
+      "name": "Messi",
+      "count": 242
+    },
+    {
+      "name": "Ronaldo / CR7",
+      "count": 189
+    },
+    {
+      "name": "Mbappé",
+      "count": 179
+    },
+    {
+      "name": "Vini Jr",
+      "count": 127
+    },
+    {
+      "name": "Lamine Yamal",
+      "count": 125
+    },
+    {
+      "name": "Haaland",
+      "count": 70
+    },
+    {
+      "name": "Cech",
+      "count": 62
+    },
+    {
+      "name": "Dembele",
+      "count": 55
+    },
+    {
+      "name": "Kane",
+      "count": 53
+    },
+    {
+      "name": "Shevchenko",
+      "count": 42
+    },
+    {
+      "name": "Bale",
+      "count": 35
+    },
+    {
+      "name": "Baggio",
+      "count": 33
+    }
+  ],
+  "top_pairs": [
+    {
+      "pair": [
+        "Lesele",
+        "Sibonelo_Kheswa"
+      ],
+      "count": 4261
+    },
+    {
+      "pair": [
+        "Sibonelo_Kheswa",
+        "Zakazaka"
+      ],
+      "count": 2853
+    },
+    {
+      "pair": [
+        "New Here",
+        "Sibonelo_Kheswa"
+      ],
+      "count": 2844
+    },
+    {
+      "pair": [
+        "Rosey",
+        "Sibonelo_Kheswa"
+      ],
+      "count": 1700
+    },
+    {
+      "pair": [
+        "Lesele",
+        "New Here"
+      ],
+      "count": 1555
+    },
+    {
+      "pair": [
+        "Lesele",
+        "Zakazaka"
+      ],
+      "count": 1505
+    },
+    {
+      "pair": [
+        "Lol Complain",
+        "Sibonelo_Kheswa"
+      ],
+      "count": 1331
+    },
+    {
+      "pair": [
+        "Sibonelo_Kheswa",
+        "~ €Lero¥"
+      ],
+      "count": 1330
+    },
+    {
+      "pair": [
+        "New Here",
+        "Zakazaka"
+      ],
+      "count": 1240
+    },
+    {
+      "pair": [
+        "Zakazaka",
+        "~ €Lero¥"
+      ],
+      "count": 1082
+    }
+  ]
+}
